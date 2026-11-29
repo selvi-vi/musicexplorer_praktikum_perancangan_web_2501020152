@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Explorer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-slate-900 border-b border-slate-800 px-6 py-5">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-purple-400">
+                ♫ Music Explorer
+            </h1>
+
+            <span class="text-sm text-gray-400">
+                Discover Your Music
+            </span>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="text-center px-6 py-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+            Find Your Favorite Music
+        </h2>
+
+        <p class="text-gray-400 mb-8">
+            Cari lagu dan temukan musik favoritmu.
+        </p>
+
+        <!-- Search -->
+        <form id="searchForm"
+            class="max-w-xl mx-auto flex gap-2">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari judul lagu atau penyanyi..."
+                class="w-full p-4 rounded-xl bg-slate-800 border border-slate-700 focus:outline-none focus:border-purple-500"
+                required
+            >
+
+            <button
+                type="submit"
+                class="bg-purple-600 px-6 rounded-xl hover:bg-purple-700">
+                Cari
+            </button>
+
+        </form>
+    </header>
+
+    <!-- Main -->
+    <main class="max-w-6xl mx-auto px-6 pb-16">
+
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="text-2xl font-bold">
+                Music Collection
+            </h3>
+
+            <span id="totalData" class="text-gray-400 text-sm">
+                0 lagu
+            </span>
+        </div>
+
+        <p id="loading" class="hidden text-center text-purple-400 py-10">
+            Sedang mencari lagu...
+        </p>
+
+        <p id="error" class="hidden text-center text-red-400 py-5"></p>
+
+        <!-- Music Cards -->
+        <div id="musicContainer"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-center py-6 text-gray-500 text-sm">
+        © 2026 Music Explorer | Powered by iTunes API
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
